@@ -21,3 +21,11 @@ python open_locators.py
 ```
 
 The script prints the page title and saves `open_locators.png` beside itself.
+
+Run the asynchronous version with:
+
+```powershell
+python open_locators_async.py
+```
+
+It prints the page title and saves `open_locators_async.png`.
