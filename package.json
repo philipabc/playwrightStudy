@@ -1,0 +1,13 @@
+{
+  "name": "playwright-locators-navigation",
+  "private": true,
+  "scripts": {
+    "open-locators": "node open_locators.js"
+  },
+  "dependencies": {
+    "playwright": "1.66.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1"
+  }
+}
